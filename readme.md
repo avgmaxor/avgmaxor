@@ -9,5 +9,5 @@ I do not work, nor do I have any desire to work, as a professional developer.
 
 ### Stuff to check out
 
-playrevolt.net
-https://maxorr.itch.io/paris
+- https://playrevolt.net
+- https://maxorr.itch.io/paris
